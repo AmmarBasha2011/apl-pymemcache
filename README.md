@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pymemcache للغة APL
 
 عميل ميمكاش. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pymemcache`.
